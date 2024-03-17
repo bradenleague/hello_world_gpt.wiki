@@ -27,6 +27,6 @@ This script demonstrates how to use deterministic randomness to generate unique 
 
 
 
-### Note:
+# Note(WIP):
 on macOS 14.4 you seemingly need to do 
 ```python3 -m venv env```
